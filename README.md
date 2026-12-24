@@ -1,9 +1,7 @@
 ## Hi 👋 
 <p align="center">
-  <img src="https://gemini.google.com/app/e618d3b032e1b705" alt="MT Developer and Engineer Banner" width="100%" />
+  <img src="./assets/mt-profile-banner.png" alt="Mridul Thakur MT Developer Banner" width="100%" />
 </p>
-
-
 # 💫 About Me:
 Hi, I'm **Mridul Thakur** 👋<br><br>I'm an aspiring **AI & ML Engineer** passionate about Python, Machine Learning, and Data Analytics. I enjoy learning new technologies, building real-world projects, and solving problems through coding.<br><br>💻 **Skills:** Python | MySQL | Pandas | NumPy | Scikit-learn | Machine Learning<br><br>🚀 Always learning, building, and growing in the world of AI & Technology!
 
