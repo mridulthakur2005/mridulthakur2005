@@ -1,6 +1,6 @@
 ## Hi 👋 
 <p align="center">
-  <img src="./assets/mt-profile-banner.png" alt="MT Developer and Engineer Banner" width="100%" />
+  <img src="https://gemini.google.com/app/e618d3b032e1b705" alt="MT Developer and Engineer Banner" width="100%" />
 </p>
 
 
