@@ -1,4 +1,7 @@
 ## Hi 👋 
+<p align="center">
+  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="Logo" width="120" height="120">
+</p>
 
 # 💫 About Me:
 Hi, I'm **Mridul Thakur** 👋<br><br>I'm an aspiring **AI & ML Engineer** passionate about Python, Machine Learning, and Data Analytics. I enjoy learning new technologies, building real-world projects, and solving problems through coding.<br><br>💻 **Skills:** Python | MySQL | Pandas | NumPy | Scikit-learn | Machine Learning<br><br>🚀 Always learning, building, and growing in the world of AI & Technology!
