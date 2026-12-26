@@ -1,15 +1,10 @@
-<div align="center">
-  <img src="./cover.jpeg" alt="Mridul Thakur - AI & ML Engineer" width="100%" />
-</div>
-
-## Hi 👋
+## Hi 👋 
 
 # 💫 About Me:
-Hi, I'm **Mridul Thakur** 👋<br><br>I'm an aspiring **AI & ML Engineer** passionate about Python, Machine Learning, and Data Analytics. I enjoy learning new technologies, building real-world projects, and solving problems through coding.<br><br>💻 **Skills:** Python | MySQL | Pandas | NumPy | Scikit-learn | Machine Learning<br><br>🚀 Always learning, building, and growing in the world of AI & Technology!
-
+Hi, I'm Mridul Thakur 👋<br><br>I'm an aspiring AI & ML Engineer passionate about Python, Machine Learning, and Data Analytics. I enjoy learning new technologies, building real-world projects, and solving problems through coding.<br><br>💻 Skills: Python | MySQL | Pandas | NumPy | Scikit-learn | Machine Learning<br><br>🚀 Always learning, building, and growing in the world of AI & Technology!
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mridulthakur_05) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mridul-thakur-3a583a318/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mridul29005@gmail.com) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mridulthakur_05) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mridul-thakur-3a583a318/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mridul29005@gmail.com) 
 
 <!-- Snake Game Repo View -->
 
@@ -28,3 +23,4 @@ Hi, I'm **Mridul Thakur** 👋<br><br>I'm an aspiring **AI & ML Engineer** passi
 [![](https://komarev.com/ghpvc/?username=mridulthakur2005&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+    with this cover image
